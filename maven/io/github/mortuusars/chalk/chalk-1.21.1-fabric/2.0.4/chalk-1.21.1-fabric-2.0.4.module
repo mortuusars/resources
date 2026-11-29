@@ -1,0 +1,139 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mortuusars.chalk",
+    "module": "chalk-1.21.1-fabric",
+    "version": "2.0.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.107.0+1.21.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "chalk-1.21.1-fabric-2.0.4.jar",
+          "url": "chalk-1.21.1-fabric-2.0.4.jar",
+          "size": 583263,
+          "sha512": "5916b8279b8bb57aa46b8a6078347c2811e65c34c9e5bc13986244e8273264a86ee40c47dbaab4a3dcd9fce92b818c9a0619f4b2f1785041784f120abbac39f2",
+          "sha256": "4bcade67728bf4554b2d27b971cce490a42914602a31da3d979bfd13bdf5888f",
+          "sha1": "69f1ffec826fc93d0f9ad92f914f9f978164a5af",
+          "md5": "36fa632031f7e480f7903a4c514def7a"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.107.0+1.21.1"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.16.9"
+          }
+        },
+        {
+          "group": "io.github.mortuusars.mortaar",
+          "module": "mortaar-1.21.1-fabric",
+          "version": {
+            "requires": "1.7.6"
+          }
+        },
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-fabric",
+          "version": {
+            "requires": "21.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "chalk-1.21.1-fabric-2.0.4.jar",
+          "url": "chalk-1.21.1-fabric-2.0.4.jar",
+          "size": 583263,
+          "sha512": "5916b8279b8bb57aa46b8a6078347c2811e65c34c9e5bc13986244e8273264a86ee40c47dbaab4a3dcd9fce92b818c9a0619f4b2f1785041784f120abbac39f2",
+          "sha256": "4bcade67728bf4554b2d27b971cce490a42914602a31da3d979bfd13bdf5888f",
+          "sha1": "69f1ffec826fc93d0f9ad92f914f9f978164a5af",
+          "md5": "36fa632031f7e480f7903a4c514def7a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "chalk-1.21.1-fabric-2.0.4-sources.jar",
+          "url": "chalk-1.21.1-fabric-2.0.4-sources.jar",
+          "size": 8112,
+          "sha512": "153363f5750978f98507967d7b2546d8d7ff0324f67861f84808bfd5a83218be6df57407f9c340e404b5201c9d9a02ff26e76a1535e1e0f2e3454a2f2c0287b8",
+          "sha256": "bfef3c0cc4c76cc55075ead90b25cbeb8caf79f5f5ff3eac5e2fadb6e6219f4c",
+          "sha1": "1ff6d7618c777840f05c2a714f1b8cc680c44589",
+          "md5": "718a0925f18314bf5cbe5c7342e707cf"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "chalk-1.21.1-fabric-2.0.4-dev-shadow.jar",
+          "url": "chalk-1.21.1-fabric-2.0.4-dev-shadow.jar",
+          "size": 411671,
+          "sha512": "bcdf4b0f9cf4b59c2c4d5d12f9be0a0bd644d94d437c7e1427f531bc0c30a5c143aa7d196bb41d0565fda613e38f4bc0ae8e2d395a173625e6c6bd3f96c0b5db",
+          "sha256": "6e0c88ace6cb4d288f6df9dcbec5a13095e93a4ec1492ce2a19ae7125c2aa7e1",
+          "sha1": "17fc339cce4f460a2e492dea63df417c466a4168",
+          "md5": "bfc076b786569092792eb909677091f0"
+        }
+      ]
+    }
+  ]
+}
