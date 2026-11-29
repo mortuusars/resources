@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mortuusars.fireflight",
+    "module": "fireflight-1.21.1-neoforge",
+    "version": "1.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "fireflight-1.21.1-neoforge-1.1.0.jar",
+          "url": "fireflight-1.21.1-neoforge-1.1.0.jar",
+          "size": 517695,
+          "sha512": "569ceb48e853727a63c4a57bfef7310de07ca80c845c7e5fd713e65607dbef864c952a3107fb3c4da15b4fe32b0b7c2fadd90966183cbfe25be8f8a052c42c30",
+          "sha256": "8388fd1e4876adf457bd6e95a9386c56fcf1dee6e9bd2544264efc205d94ea9d",
+          "sha1": "fe510d4d957d0c7147f632814b82d8d9dec54191",
+          "md5": "c33addee6475543b6358acaaf3c17ceb"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.llamalad7",
+          "module": "mixinextras-neoforge",
+          "version": {
+            "requires": "0.4.1"
+          }
+        },
+        {
+          "group": "io.github.mortuusars.mortaar",
+          "module": "mortaar-1.21.1-neoforge",
+          "version": {
+            "requires": "1.7.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fireflight-1.21.1-neoforge-1.1.0.jar",
+          "url": "fireflight-1.21.1-neoforge-1.1.0.jar",
+          "size": 517695,
+          "sha512": "569ceb48e853727a63c4a57bfef7310de07ca80c845c7e5fd713e65607dbef864c952a3107fb3c4da15b4fe32b0b7c2fadd90966183cbfe25be8f8a052c42c30",
+          "sha256": "8388fd1e4876adf457bd6e95a9386c56fcf1dee6e9bd2544264efc205d94ea9d",
+          "sha1": "fe510d4d957d0c7147f632814b82d8d9dec54191",
+          "md5": "c33addee6475543b6358acaaf3c17ceb"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fireflight-1.21.1-neoforge-1.1.0-sources.jar",
+          "url": "fireflight-1.21.1-neoforge-1.1.0-sources.jar",
+          "size": 8266,
+          "sha512": "f5399e9f0e96fbca337253168eb987ca3dec60492e08b68957f26a7961fb0e61b0eca7b6bcb175255481f1734888715a1c080395cd5a5f708cbd457390c044a9",
+          "sha256": "a70288bdd92e47a3c865665eec1a07dd5bd3425704d2fa4f558e6f01c629657a",
+          "sha1": "279cb7001fab31e73b9299428424fa078319e93d",
+          "md5": "6661fe4dc6474c482658976c5b10df0e"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fireflight-1.21.1-neoforge-1.1.0-dev-shadow.jar",
+          "url": "fireflight-1.21.1-neoforge-1.1.0-dev-shadow.jar",
+          "size": 164322,
+          "sha512": "3aa58e0c53057db517cee06307600aaf8d06dd53ab73b32654d9fea9d52e2cdebafcb36cc993f214ca08852e282e5072ae39c7baa58813eaee3247700c1fac6d",
+          "sha256": "c0633b55295b5319856e0ced2de4ccecc1730ed21916c3b77c6fc588886427bf",
+          "sha1": "06df934524650e8f5bf4fb3b83f6c154a9359908",
+          "md5": "7dbc222b9811b54345f409df55071bb7"
+        }
+      ]
+    }
+  ]
+}

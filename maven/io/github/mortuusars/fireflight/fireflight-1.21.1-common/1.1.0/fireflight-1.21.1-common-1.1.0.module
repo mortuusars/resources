@@ -1,0 +1,112 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mortuusars.fireflight",
+    "module": "fireflight-1.21.1-common",
+    "version": "1.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-common-neoforgeapi",
+          "version": {
+            "requires": "21.1.0"
+          }
+        },
+        {
+          "group": "mezz.jei",
+          "module": "jei-1.21.1-common-api",
+          "version": {
+            "requires": "19.64.0.453"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fireflight-1.21.1-common-1.1.0.jar",
+          "url": "fireflight-1.21.1-common-1.1.0.jar",
+          "size": 161376,
+          "sha512": "921ff3622174f6cb2c7d9ffbe6c5d737d65537c6160e50a4ef463bd3e8c13876d414eeebfd0f0a1b73d313c39e5acf962e8ecab46b561822d2cbe5ab0c94e388",
+          "sha256": "b970defdebccda012fe9a618c85881b42612efc109c7aa3998a7a815252a9500",
+          "sha1": "41fbe016a725f2d63c7c2fc74c5d2398c7bc0e66",
+          "md5": "ea632b91fb3ec6628c15a648720ba3e5"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-common-neoforgeapi",
+          "version": {
+            "requires": "21.1.0"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.16.9"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fireflight-1.21.1-common-1.1.0.jar",
+          "url": "fireflight-1.21.1-common-1.1.0.jar",
+          "size": 161376,
+          "sha512": "921ff3622174f6cb2c7d9ffbe6c5d737d65537c6160e50a4ef463bd3e8c13876d414eeebfd0f0a1b73d313c39e5acf962e8ecab46b561822d2cbe5ab0c94e388",
+          "sha256": "b970defdebccda012fe9a618c85881b42612efc109c7aa3998a7a815252a9500",
+          "sha1": "41fbe016a725f2d63c7c2fc74c5d2398c7bc0e66",
+          "md5": "ea632b91fb3ec6628c15a648720ba3e5"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fireflight-1.21.1-common-1.1.0-sources.jar",
+          "url": "fireflight-1.21.1-common-1.1.0-sources.jar",
+          "size": 113967,
+          "sha512": "d904affde4ddb8850d0d546c54e44de49bc558a755033f7b3767965cae70b77bc72a9871b0a5f62667d383096f3240e474eb14c90894514561ceb6c083dbd4da",
+          "sha256": "9ba99888c5df2b2cf2fee3cede3487c9e4756679e803f6e612cc29f15eed9a1d",
+          "sha1": "f6a0b0af4b0ef64282b4c3d6d0c6efd95900152c",
+          "md5": "5cf3c968d3636be80f23369053875329"
+        }
+      ]
+    }
+  ]
+}

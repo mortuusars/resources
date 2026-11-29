@@ -1,0 +1,139 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mortuusars.fireflight",
+    "module": "fireflight-1.21.1-fabric",
+    "version": "1.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.2.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.116.5+1.21.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fireflight-1.21.1-fabric-1.1.0.jar",
+          "url": "fireflight-1.21.1-fabric-1.1.0.jar",
+          "size": 328031,
+          "sha512": "7ac4859d5184a3efac15a2b2a4a9fae0eda584b6e6133f31a2c839ef5f4b1163d9f77ed2a6b693d953c5678cc224c44b3d9cf650b045244367bda49e35f6937e",
+          "sha256": "65d6454e7e4418f9a234e291b857984e0b5efc78ab2a9ba438d7605f08261a7b",
+          "sha1": "964838fab78979d915b7f2d6f151de57a8c25aa5",
+          "md5": "9cebd6cc83d779a9d1affdfcb17b5131"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.116.5+1.21.1"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.16.9"
+          }
+        },
+        {
+          "group": "io.github.mortuusars.mortaar",
+          "module": "mortaar-1.21.1-fabric",
+          "version": {
+            "requires": "1.7.6"
+          }
+        },
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-fabric",
+          "version": {
+            "requires": "21.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fireflight-1.21.1-fabric-1.1.0.jar",
+          "url": "fireflight-1.21.1-fabric-1.1.0.jar",
+          "size": 328031,
+          "sha512": "7ac4859d5184a3efac15a2b2a4a9fae0eda584b6e6133f31a2c839ef5f4b1163d9f77ed2a6b693d953c5678cc224c44b3d9cf650b045244367bda49e35f6937e",
+          "sha256": "65d6454e7e4418f9a234e291b857984e0b5efc78ab2a9ba438d7605f08261a7b",
+          "sha1": "964838fab78979d915b7f2d6f151de57a8c25aa5",
+          "md5": "9cebd6cc83d779a9d1affdfcb17b5131"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fireflight-1.21.1-fabric-1.1.0-sources.jar",
+          "url": "fireflight-1.21.1-fabric-1.1.0-sources.jar",
+          "size": 4867,
+          "sha512": "a47059bf05833d64ccebdeffc30dfd6c88afc2add003be57f9c6fb317b0e0ae676fcaec2c6ea18eccd6a85d0c3dfd728747969d633d3091ea276d07b0df88c7c",
+          "sha256": "88f57e5ed0f92d47ba4f7fbdfb1cc3e76ce74d7c374b531ead0b46f96c10f0c8",
+          "sha1": "86fe493b98e3689a5c182d2b8acb51f0093764b5",
+          "md5": "72617bedcd2b70cf5ce3349d95a36883"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fireflight-1.21.1-fabric-1.1.0-dev-shadow.jar",
+          "url": "fireflight-1.21.1-fabric-1.1.0-dev-shadow.jar",
+          "size": 157961,
+          "sha512": "47b3471c06140fb0740972590d2bf8e9637aa8bd47cc00bed003eda75ad6d23c0e7ad6f16f695efb340622a7bfbada8fcc35745e1cf0e6da4f5a4de906c621c8",
+          "sha256": "6eb7f64c9ce4d768265101f2854f27237225539e82de8a73a6f1140a226ecdc0",
+          "sha1": "d329a7685ebbdc5e57da4c5525d9f376cec975e8",
+          "md5": "670cf908efb2111dd860bbebc0ea54b6"
+        }
+      ]
+    }
+  ]
+}
