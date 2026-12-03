@@ -1,0 +1,140 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mortuusars.chalk",
+    "module": "chalk-26.3-fabric",
+    "version": "2.0.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.155.0+26.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "chalk-26.3-fabric-2.0.6.jar",
+          "url": "chalk-26.3-fabric-2.0.6.jar",
+          "size": 542213,
+          "sha512": "700a22766226004d895891c4f5e3832a85efc3f2fd924e43f715059fcc52d1285098a8df48547bf2cdbbadb7d2b70a803e114fb31d4a93e3136fb5228307c44f",
+          "sha256": "e5c96040d1361f3ef3684cb4eb39911a461d1eb7b6e7e7a8e5ba63673eda71b4",
+          "sha1": "82e9ee610bf501633825f5d45efb8ab0891b720e",
+          "md5": "06accaa1a36b69cbcb0c9776f664765c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.18.5"
+          }
+        },
+        {
+          "group": "io.github.mortuusars.mortaar",
+          "module": "mortaar-26.3-fabric",
+          "version": {
+            "requires": "1.7.6"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.155.0+26.3"
+          }
+        },
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-fabric",
+          "version": {
+            "requires": "26.3.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "chalk-26.3-fabric-2.0.6.jar",
+          "url": "chalk-26.3-fabric-2.0.6.jar",
+          "size": 542213,
+          "sha512": "700a22766226004d895891c4f5e3832a85efc3f2fd924e43f715059fcc52d1285098a8df48547bf2cdbbadb7d2b70a803e114fb31d4a93e3136fb5228307c44f",
+          "sha256": "e5c96040d1361f3ef3684cb4eb39911a461d1eb7b6e7e7a8e5ba63673eda71b4",
+          "sha1": "82e9ee610bf501633825f5d45efb8ab0891b720e",
+          "md5": "06accaa1a36b69cbcb0c9776f664765c"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "chalk-26.3-fabric-2.0.6-sources.jar",
+          "url": "chalk-26.3-fabric-2.0.6-sources.jar",
+          "size": 266159,
+          "sha512": "e7b8c270b57a8fb233f388b27107688e9724d58565ba6e445869e0ff5637d601172c21d3379afa1da53d87ca1bef8501300910fff22385c4a71f3b85a9f7d96e",
+          "sha256": "68b94855974c2d5eefaaac48641bc93a411907df3858e744e0a6ce8be5564766",
+          "sha1": "9a465fa9c1308821ae7591e364bad0617ff668f7",
+          "md5": "0b65fab16ee65144188e4ebe7299ee52"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "chalk-26.3-fabric-2.0.6.jar",
+          "url": "chalk-26.3-fabric-2.0.6.jar",
+          "size": 542213,
+          "sha512": "700a22766226004d895891c4f5e3832a85efc3f2fd924e43f715059fcc52d1285098a8df48547bf2cdbbadb7d2b70a803e114fb31d4a93e3136fb5228307c44f",
+          "sha256": "e5c96040d1361f3ef3684cb4eb39911a461d1eb7b6e7e7a8e5ba63673eda71b4",
+          "sha1": "82e9ee610bf501633825f5d45efb8ab0891b720e",
+          "md5": "06accaa1a36b69cbcb0c9776f664765c"
+        }
+      ]
+    }
+  ]
+}

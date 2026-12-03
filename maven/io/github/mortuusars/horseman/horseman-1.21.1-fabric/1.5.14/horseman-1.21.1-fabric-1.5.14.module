@@ -1,0 +1,174 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mortuusars.horseman",
+    "module": "horseman-1.21.1-fabric",
+    "version": "1.5.14",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.9"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "mezz.jei",
+          "module": "jei-1.21.1-common-api",
+          "version": {
+            "requires": "19.19.0.220"
+          }
+        },
+        {
+          "group": "curse.maven",
+          "module": "jade-324717",
+          "version": {
+            "requires": "6155158"
+          }
+        },
+        {
+          "group": "mezz.jei",
+          "module": "jei-1.21.1-fabric-api",
+          "version": {
+            "requires": "19.19.0.220"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "horseman-1.21.1-fabric-1.5.14.jar",
+          "url": "horseman-1.21.1-fabric-1.5.14.jar",
+          "size": 269625,
+          "sha512": "19d4c72544f9519f6df54f744249555d8106c5b7c6b8818600444329ad6dc2c8402aa159d87bfe92590c639dbf19876d99dfaceb0a2509f1625a491a2bb0ee5e",
+          "sha256": "07fcde103987b369cf9d598260909fcabf0477f1746e154b4236fba3d5fc63c1",
+          "sha1": "98856738fb9f4c7fe5efbc5fb233bba132d92106",
+          "md5": "f3a44909f0cb5bc25d5825e28c688c2a"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.16.9"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.102.1+1.21.1"
+          }
+        },
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-fabric",
+          "version": {
+            "requires": "21.1.0"
+          }
+        },
+        {
+          "group": "mezz.jei",
+          "module": "jei-1.21.1-fabric",
+          "version": {
+            "requires": "19.19.0.220"
+          }
+        },
+        {
+          "group": "maven.modrinth",
+          "module": "sodium",
+          "version": {
+            "requires": "mc1.21.1-0.6.13-fabric"
+          }
+        },
+        {
+          "group": "maven.modrinth",
+          "module": "iris",
+          "version": {
+            "requires": "1.8.8+1.21.1-fabric"
+          }
+        },
+        {
+          "group": "maven.modrinth",
+          "module": "modmenu",
+          "version": {
+            "requires": "YIfqIJ8q"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "horseman-1.21.1-fabric-1.5.14.jar",
+          "url": "horseman-1.21.1-fabric-1.5.14.jar",
+          "size": 269625,
+          "sha512": "19d4c72544f9519f6df54f744249555d8106c5b7c6b8818600444329ad6dc2c8402aa159d87bfe92590c639dbf19876d99dfaceb0a2509f1625a491a2bb0ee5e",
+          "sha256": "07fcde103987b369cf9d598260909fcabf0477f1746e154b4236fba3d5fc63c1",
+          "sha1": "98856738fb9f4c7fe5efbc5fb233bba132d92106",
+          "md5": "f3a44909f0cb5bc25d5825e28c688c2a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "horseman-1.21.1-fabric-1.5.14-sources.jar",
+          "url": "horseman-1.21.1-fabric-1.5.14-sources.jar",
+          "size": 13636,
+          "sha512": "a1eb21bdff4156e0f0cb58bca42ec15fafc7247116fffca07dcac3ca6301d47e0f7806f561b1f3db4e702c9a72402766db2f16db467e0a660ba324e28309afe0",
+          "sha256": "02e1d3ca6b7024d3c8f1a35cffbdae92c851c67d7fcb05806b2bec513b189c53",
+          "sha1": "06ca323f96f5c867b8c5b1f25194f3e6605c9f66",
+          "md5": "4eaab37f1561b1af81cd83c18936041e"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "horseman-1.21.1-fabric-1.5.14-dev-shadow.jar",
+          "url": "horseman-1.21.1-fabric-1.5.14-dev-shadow.jar",
+          "size": 267469,
+          "sha512": "a9aadf63c02ac3dffbe0af73550b406d870aaa1deffbca8204bdc1e68eeeca4d6a2fdf031c4b2a221a0fffb704f066e5a36c0b6908270676b361795df9145351",
+          "sha256": "3e69a57d856a64ea22f5e32df0b7c72507c762f412bcc10accab90dda7cc1ae4",
+          "sha1": "b492fdc27145dceb2e6821529d5b41573e61c4e1",
+          "md5": "da2ee41c02a76d34dee3b8a83a7fbdfe"
+        }
+      ]
+    }
+  ]
+}

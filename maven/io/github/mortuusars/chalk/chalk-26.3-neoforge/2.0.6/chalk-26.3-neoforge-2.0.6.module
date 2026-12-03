@@ -1,0 +1,110 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mortuusars.chalk",
+    "module": "chalk-26.3-neoforge",
+    "version": "2.0.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "chalk-26.3-neoforge-2.0.6.jar",
+          "url": "chalk-26.3-neoforge-2.0.6.jar",
+          "size": 573662,
+          "sha512": "0bea20c5e26bf59944db10034697b4c64a2fa66e0891ffe16ee9ce7b5116106a5926826ab9b6c46e33d5d582d39739e909e33319fcf7f72c63ac0b1aaccf02ee",
+          "sha256": "fa88a98946afbe94e522cf995985632839cdeff33fd0dda0572aaf1eaf8ad047",
+          "sha1": "1c337ca0eace2ab429d144e7636d3ac87c245f4d",
+          "md5": "6836f3a995c2bb4e2ad3ca1b6508ecf4"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.mortuusars.mortaar",
+          "module": "mortaar-26.3-neoforge",
+          "version": {
+            "requires": "1.7.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "chalk-26.3-neoforge-2.0.6.jar",
+          "url": "chalk-26.3-neoforge-2.0.6.jar",
+          "size": 573662,
+          "sha512": "0bea20c5e26bf59944db10034697b4c64a2fa66e0891ffe16ee9ce7b5116106a5926826ab9b6c46e33d5d582d39739e909e33319fcf7f72c63ac0b1aaccf02ee",
+          "sha256": "fa88a98946afbe94e522cf995985632839cdeff33fd0dda0572aaf1eaf8ad047",
+          "sha1": "1c337ca0eace2ab429d144e7636d3ac87c245f4d",
+          "md5": "6836f3a995c2bb4e2ad3ca1b6508ecf4"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "chalk-26.3-neoforge-2.0.6-sources.jar",
+          "url": "chalk-26.3-neoforge-2.0.6-sources.jar",
+          "size": 280593,
+          "sha512": "fa5ae81790f76a098cf2616fc23d7e0a1c5462f6e16ad49ff29b0f2b874211cf3a20f97a871080904e0f159b0a24445e873a49f2e7963e15e68f71393472553f",
+          "sha256": "19f5e7c92749a3343dfc3377b7677bb9bb042e6307f416dd8396dc5e491015f5",
+          "sha1": "b36d7dc7b96e54c95e819e50375a3f83d1bc73ca",
+          "md5": "97c02b1a75dda61947815866598418af"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "chalk-26.3-neoforge-2.0.6.jar",
+          "url": "chalk-26.3-neoforge-2.0.6.jar",
+          "size": 573662,
+          "sha512": "0bea20c5e26bf59944db10034697b4c64a2fa66e0891ffe16ee9ce7b5116106a5926826ab9b6c46e33d5d582d39739e909e33319fcf7f72c63ac0b1aaccf02ee",
+          "sha256": "fa88a98946afbe94e522cf995985632839cdeff33fd0dda0572aaf1eaf8ad047",
+          "sha1": "1c337ca0eace2ab429d144e7636d3ac87c245f4d",
+          "md5": "6836f3a995c2bb4e2ad3ca1b6508ecf4"
+        }
+      ]
+    }
+  ]
+}

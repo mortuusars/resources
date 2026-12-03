@@ -1,0 +1,119 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mortuusars.horseman",
+    "module": "horseman-1.21.1-common",
+    "version": "1.5.14",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.9"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-common-neoforgeapi",
+          "version": {
+            "requires": "21.1.0"
+          }
+        },
+        {
+          "group": "mezz.jei",
+          "module": "jei-1.21.1-common-api",
+          "version": {
+            "requires": "19.19.0.220"
+          }
+        },
+        {
+          "group": "curse.maven",
+          "module": "jade-324717",
+          "version": {
+            "requires": "6155158"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "horseman-1.21.1-common-1.5.14.jar",
+          "url": "horseman-1.21.1-common-1.5.14.jar",
+          "size": 251854,
+          "sha512": "69be6e910ca7eb7ae7ac821d2af65bbc6c8f4eca6c6c5955891437cd3bcc0bf3a0b0681336b94414e46713491429af0d2977f797c4a9a03541d341d6ff65d283",
+          "sha256": "23c0557ec65efcc54921f746022f2c776a1340ad25001b8786438a8e822060df",
+          "sha1": "4d625ef6069b083f43bb63505f6d2bacd3fa3d4c",
+          "md5": "5a455ebf06303814a3de7ef8114faf81"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-common-neoforgeapi",
+          "version": {
+            "requires": "21.1.0"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.16.9"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "horseman-1.21.1-common-1.5.14.jar",
+          "url": "horseman-1.21.1-common-1.5.14.jar",
+          "size": 251854,
+          "sha512": "69be6e910ca7eb7ae7ac821d2af65bbc6c8f4eca6c6c5955891437cd3bcc0bf3a0b0681336b94414e46713491429af0d2977f797c4a9a03541d341d6ff65d283",
+          "sha256": "23c0557ec65efcc54921f746022f2c776a1340ad25001b8786438a8e822060df",
+          "sha1": "4d625ef6069b083f43bb63505f6d2bacd3fa3d4c",
+          "md5": "5a455ebf06303814a3de7ef8114faf81"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "horseman-1.21.1-common-1.5.14-sources.jar",
+          "url": "horseman-1.21.1-common-1.5.14-sources.jar",
+          "size": 168024,
+          "sha512": "7c007b44fbb6167b3e77845705600ed858848fd71daf8280f28feb1a17170631afb8f8acbedc0a6c2653f7d7759e72493067a200b2abffb0f101b4f046a83a2d",
+          "sha256": "0ab3cbc54b5f17050438688910a92b7547c0bd02d415499f8fde5fba9a0f2e18",
+          "sha1": "1f80b2a1553c191fcb377b4c92b5a6c3b6228553",
+          "md5": "e588c86f24d4de90b722bf73c100a7b1"
+        }
+      ]
+    }
+  ]
+}

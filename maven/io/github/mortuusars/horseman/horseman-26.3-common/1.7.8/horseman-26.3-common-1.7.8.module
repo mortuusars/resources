@@ -1,0 +1,133 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mortuusars.horseman",
+    "module": "horseman-26.3-common",
+    "version": "1.7.8",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-common-neoforgeapi",
+          "version": {
+            "requires": "26.3.1"
+          }
+        },
+        {
+          "group": "mezz.jei",
+          "module": "jei-26.3-common-api",
+          "version": {
+            "requires": "31.9.0.57"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "horseman-26.3-common-1.7.8.jar",
+          "url": "horseman-26.3-common-1.7.8.jar",
+          "size": 258355,
+          "sha512": "8472eed1c7d2aa05e0d3da87800bba6fc9621c66f084b8daf4e21c8b37b90606adf392ecc0de02f1b8c5cc79d90e3c505c9cb1e2f19e00076f121b3bd52e9c0a",
+          "sha256": "4c61d1ef6ec7df32a170ad615e293fb9b949c2b681c7edbf9a343699e46bbd51",
+          "sha1": "02f0790f80b7e1d04266db4b89d09762fee172de",
+          "md5": "1415b0d8dd063f321f842204c93ccfd4"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.19.5"
+          }
+        },
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-common-neoforgeapi",
+          "version": {
+            "requires": "26.3.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "horseman-26.3-common-1.7.8.jar",
+          "url": "horseman-26.3-common-1.7.8.jar",
+          "size": 258355,
+          "sha512": "8472eed1c7d2aa05e0d3da87800bba6fc9621c66f084b8daf4e21c8b37b90606adf392ecc0de02f1b8c5cc79d90e3c505c9cb1e2f19e00076f121b3bd52e9c0a",
+          "sha256": "4c61d1ef6ec7df32a170ad615e293fb9b949c2b681c7edbf9a343699e46bbd51",
+          "sha1": "02f0790f80b7e1d04266db4b89d09762fee172de",
+          "md5": "1415b0d8dd063f321f842204c93ccfd4"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "horseman-26.3-common-1.7.8-sources.jar",
+          "url": "horseman-26.3-common-1.7.8-sources.jar",
+          "size": 179680,
+          "sha512": "ff58542dae371c9aae72106da9df337fa3c731e6ad7cd530577f60fe7da58dab809312392e31ff6492c284e40af3b3e88f6f21de253eb2466121f76a87cba3dc",
+          "sha256": "d646b44f1b7a5842500eee3593c207b7aa3431f6416c6b90ffa05c6d2f1b700f",
+          "sha1": "248ae2751c09e470030420c09245da1363627b10",
+          "md5": "adbe420bc498d4efe23a08d4d02bf5f2"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "horseman-26.3-common-1.7.8.jar",
+          "url": "horseman-26.3-common-1.7.8.jar",
+          "size": 258355,
+          "sha512": "8472eed1c7d2aa05e0d3da87800bba6fc9621c66f084b8daf4e21c8b37b90606adf392ecc0de02f1b8c5cc79d90e3c505c9cb1e2f19e00076f121b3bd52e9c0a",
+          "sha256": "4c61d1ef6ec7df32a170ad615e293fb9b949c2b681c7edbf9a343699e46bbd51",
+          "sha1": "02f0790f80b7e1d04266db4b89d09762fee172de",
+          "md5": "1415b0d8dd063f321f842204c93ccfd4"
+        }
+      ]
+    }
+  ]
+}
