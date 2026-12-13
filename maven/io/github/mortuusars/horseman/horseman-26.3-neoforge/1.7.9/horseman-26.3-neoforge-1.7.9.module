@@ -1,0 +1,101 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mortuusars.horseman",
+    "module": "horseman-26.3-neoforge",
+    "version": "1.7.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "horseman-26.3-neoforge-1.7.9.jar",
+          "url": "horseman-26.3-neoforge-1.7.9.jar",
+          "size": 279866,
+          "sha512": "6f2f59531b74d9af23875b80e6228f5dc24bd8f8d6250a533be03a27e558ef18fc12f7237bf6bb33e75e711983c0c53bbb3e39a96a10fac0533059a19a043d31",
+          "sha256": "dcd4bf861891de20d355e3894f4d402797145a6a4d15a5d036675e3c8db37589",
+          "sha1": "25c5c2c3359409c54e695eed3805ff6b1a2266fe",
+          "md5": "5e08769227555cb128cc90b5aab3ea6a"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "horseman-26.3-neoforge-1.7.9.jar",
+          "url": "horseman-26.3-neoforge-1.7.9.jar",
+          "size": 279866,
+          "sha512": "6f2f59531b74d9af23875b80e6228f5dc24bd8f8d6250a533be03a27e558ef18fc12f7237bf6bb33e75e711983c0c53bbb3e39a96a10fac0533059a19a043d31",
+          "sha256": "dcd4bf861891de20d355e3894f4d402797145a6a4d15a5d036675e3c8db37589",
+          "sha1": "25c5c2c3359409c54e695eed3805ff6b1a2266fe",
+          "md5": "5e08769227555cb128cc90b5aab3ea6a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "horseman-26.3-neoforge-1.7.9-sources.jar",
+          "url": "horseman-26.3-neoforge-1.7.9-sources.jar",
+          "size": 190476,
+          "sha512": "3acc253f9a8f0a875d4da0eba02d2699542a9a528df9047e8fbe0c7dbe0a24dfa42e7d6f6c6879324700ed5d2179a7d5c77f5b880dc4d0ba0617bc039f72f1f0",
+          "sha256": "fe30f48c5816b1a0f468aa23ffbad283ea2dda2f80820e9243779b262af57d95",
+          "sha1": "a0a6d5d07cfa7239854c6f651b39f3f1d88c9e66",
+          "md5": "20b9c9423ea6904343a89796cd409bdd"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "horseman-26.3-neoforge-1.7.9.jar",
+          "url": "horseman-26.3-neoforge-1.7.9.jar",
+          "size": 279866,
+          "sha512": "6f2f59531b74d9af23875b80e6228f5dc24bd8f8d6250a533be03a27e558ef18fc12f7237bf6bb33e75e711983c0c53bbb3e39a96a10fac0533059a19a043d31",
+          "sha256": "dcd4bf861891de20d355e3894f4d402797145a6a4d15a5d036675e3c8db37589",
+          "sha1": "25c5c2c3359409c54e695eed3805ff6b1a2266fe",
+          "md5": "5e08769227555cb128cc90b5aab3ea6a"
+        }
+      ]
+    }
+  ]
+}

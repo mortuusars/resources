@@ -1,0 +1,133 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mortuusars.horseman",
+    "module": "horseman-26.3-fabric",
+    "version": "1.7.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.161.0+26.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "horseman-26.3-fabric-1.7.9.jar",
+          "url": "horseman-26.3-fabric-1.7.9.jar",
+          "size": 283121,
+          "sha512": "69d571ff1b6326db6387fa8e1bb055cca011df8fc60f4380f0985452cbaa392bc40cdac3b0bd8b6c425765add4e4e6691628b971a064d77bda2d2b32bf945dfd",
+          "sha256": "16071c5141a95a86c068cf559cac41e1451df327ab23670431aefd26c220bdd5",
+          "sha1": "662d22d7ed2748ad4d44968c64f02f61f160aa76",
+          "md5": "efabb82ea2d6002e5fe281a793a62827"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.19.5"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.161.0+26.3"
+          }
+        },
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-fabric",
+          "version": {
+            "requires": "26.3.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "horseman-26.3-fabric-1.7.9.jar",
+          "url": "horseman-26.3-fabric-1.7.9.jar",
+          "size": 283121,
+          "sha512": "69d571ff1b6326db6387fa8e1bb055cca011df8fc60f4380f0985452cbaa392bc40cdac3b0bd8b6c425765add4e4e6691628b971a064d77bda2d2b32bf945dfd",
+          "sha256": "16071c5141a95a86c068cf559cac41e1451df327ab23670431aefd26c220bdd5",
+          "sha1": "662d22d7ed2748ad4d44968c64f02f61f160aa76",
+          "md5": "efabb82ea2d6002e5fe281a793a62827"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "horseman-26.3-fabric-1.7.9-sources.jar",
+          "url": "horseman-26.3-fabric-1.7.9-sources.jar",
+          "size": 191776,
+          "sha512": "2a862d90480c2f48e28cf1ff6d0b71e3d7704af6dafc1d5ee98a4925a059fbd87ef9ed6c017606d4038f9b10d1cc3e7a0333be1b156a79746d815fd76dc752f9",
+          "sha256": "ea43aefc9a5d6c359f06895c2d171167d14e7025a73b881af2886c84194bbca9",
+          "sha1": "dea14256697cf583773103a425f5aeb10d19d59c",
+          "md5": "4c254dcb36cfe1af4f198a2319e1904d"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "horseman-26.3-fabric-1.7.9.jar",
+          "url": "horseman-26.3-fabric-1.7.9.jar",
+          "size": 283121,
+          "sha512": "69d571ff1b6326db6387fa8e1bb055cca011df8fc60f4380f0985452cbaa392bc40cdac3b0bd8b6c425765add4e4e6691628b971a064d77bda2d2b32bf945dfd",
+          "sha256": "16071c5141a95a86c068cf559cac41e1451df327ab23670431aefd26c220bdd5",
+          "sha1": "662d22d7ed2748ad4d44968c64f02f61f160aa76",
+          "md5": "efabb82ea2d6002e5fe281a793a62827"
+        }
+      ]
+    }
+  ]
+}

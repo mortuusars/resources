@@ -1,0 +1,165 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mortuusars.horseman",
+    "module": "horseman-1.21.1-neoforge",
+    "version": "1.5.15",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.9"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "mezz.jei",
+          "module": "jei-1.21.1-common-api",
+          "version": {
+            "requires": "19.19.0.220"
+          }
+        },
+        {
+          "group": "curse.maven",
+          "module": "jade-324717",
+          "version": {
+            "requires": "6155158"
+          }
+        },
+        {
+          "group": "mezz.jei",
+          "module": "jei-1.21.1-neoforge-api",
+          "version": {
+            "requires": "19.19.0.220"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "horseman-1.21.1-neoforge-1.5.15.jar",
+          "url": "horseman-1.21.1-neoforge-1.5.15.jar",
+          "size": 455534,
+          "sha512": "e41956a2b0f0e6f1ccd6078502799c11fab694546fea3ace4a2a8dfa1303e3ca89f70031ccfbc99bd6055389a37ce4ff9f597c46c3e79413b4be7213decfc43a",
+          "sha256": "96dd1dcfb099a6389a53ac1cb6552b71fd5c85d6c4d69a7c2dfe681f38111fc9",
+          "sha1": "0555c81a7c648a6352c54a7628db58e1f712b536",
+          "md5": "2dc1e4ce3dc93451f09766abec4f58c0"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.llamalad7",
+          "module": "mixinextras-neoforge",
+          "version": {
+            "requires": "0.4.1"
+          }
+        },
+        {
+          "group": "mezz.jei",
+          "module": "jei-1.21.1-neoforge",
+          "version": {
+            "requires": "19.19.0.220"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "curse.maven",
+          "module": "jade-324717",
+          "version": {
+            "requires": "6155158"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "curse.maven",
+          "module": "embeddium-908741",
+          "version": {
+            "requires": "6118392"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "horseman-1.21.1-neoforge-1.5.15.jar",
+          "url": "horseman-1.21.1-neoforge-1.5.15.jar",
+          "size": 455534,
+          "sha512": "e41956a2b0f0e6f1ccd6078502799c11fab694546fea3ace4a2a8dfa1303e3ca89f70031ccfbc99bd6055389a37ce4ff9f597c46c3e79413b4be7213decfc43a",
+          "sha256": "96dd1dcfb099a6389a53ac1cb6552b71fd5c85d6c4d69a7c2dfe681f38111fc9",
+          "sha1": "0555c81a7c648a6352c54a7628db58e1f712b536",
+          "md5": "2dc1e4ce3dc93451f09766abec4f58c0"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "horseman-1.21.1-neoforge-1.5.15-sources.jar",
+          "url": "horseman-1.21.1-neoforge-1.5.15-sources.jar",
+          "size": 13361,
+          "sha512": "1305b596f30b13b7e67b4b06efe7629770bc644fdb4bdad2ac87960c323419ead470bb708087921c94e84f4e2a6595eaeb926efc01c2c7e6e4979086931cc3bb",
+          "sha256": "6cc75f5681cc4853e3227920d1ef6550154bfe45e5cc860fb08d0ed2e0b75788",
+          "sha1": "dbe5e8b2ac61d81017343836dca6f0c1ea960e1c",
+          "md5": "8ed0a2932918dadafa296b119c198e53"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "horseman-1.21.1-neoforge-1.5.15-dev-shadow.jar",
+          "url": "horseman-1.21.1-neoforge-1.5.15-dev-shadow.jar",
+          "size": 267925,
+          "sha512": "f6beffc23a2c7771a6adf7d78a6106ead22bd5e4f1d86a0da866e994f1061582c8ad78bcabc3a3f10d58b7b701befbe75b4225fa23fd6bb8e69bbab3344ca39d",
+          "sha256": "8e329bb04fce5c5bda55ff6834f5dadd0cb4d3ba373a388e50bd89c622c4b7f4",
+          "sha1": "7abc0855fafdc3ab3e8916082b040e2bab555b13",
+          "md5": "81e495ff6e9db8a7637fdcc9ef61ac95"
+        }
+      ]
+    }
+  ]
+}
