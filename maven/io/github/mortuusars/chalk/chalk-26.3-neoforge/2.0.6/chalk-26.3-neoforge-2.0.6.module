@@ -27,11 +27,11 @@
         {
           "name": "chalk-26.3-neoforge-2.0.6.jar",
           "url": "chalk-26.3-neoforge-2.0.6.jar",
-          "size": 573662,
-          "sha512": "0bea20c5e26bf59944db10034697b4c64a2fa66e0891ffe16ee9ce7b5116106a5926826ab9b6c46e33d5d582d39739e909e33319fcf7f72c63ac0b1aaccf02ee",
-          "sha256": "fa88a98946afbe94e522cf995985632839cdeff33fd0dda0572aaf1eaf8ad047",
-          "sha1": "1c337ca0eace2ab429d144e7636d3ac87c245f4d",
-          "md5": "6836f3a995c2bb4e2ad3ca1b6508ecf4"
+          "size": 578404,
+          "sha512": "a1474e26c33c9353fef8645318228718d193cbc3661b9530cf4bb3acab6d600146206330cc6f27dbf448b366e2c696229c4e0b32e86922871edaf128d241fc36",
+          "sha256": "1d921c492c0306e23508ec26970f88cc1be6ef5b7bc85b7109c33cfe618160c3",
+          "sha1": "33d73f2f8e39042a77253de0c11fa5805d928513",
+          "md5": "f6ab90b86fc49821b3986f8a761eef8a"
         }
       ]
     },
@@ -57,11 +57,11 @@
         {
           "name": "chalk-26.3-neoforge-2.0.6.jar",
           "url": "chalk-26.3-neoforge-2.0.6.jar",
-          "size": 573662,
-          "sha512": "0bea20c5e26bf59944db10034697b4c64a2fa66e0891ffe16ee9ce7b5116106a5926826ab9b6c46e33d5d582d39739e909e33319fcf7f72c63ac0b1aaccf02ee",
-          "sha256": "fa88a98946afbe94e522cf995985632839cdeff33fd0dda0572aaf1eaf8ad047",
-          "sha1": "1c337ca0eace2ab429d144e7636d3ac87c245f4d",
-          "md5": "6836f3a995c2bb4e2ad3ca1b6508ecf4"
+          "size": 578404,
+          "sha512": "a1474e26c33c9353fef8645318228718d193cbc3661b9530cf4bb3acab6d600146206330cc6f27dbf448b366e2c696229c4e0b32e86922871edaf128d241fc36",
+          "sha256": "1d921c492c0306e23508ec26970f88cc1be6ef5b7bc85b7109c33cfe618160c3",
+          "sha1": "33d73f2f8e39042a77253de0c11fa5805d928513",
+          "md5": "f6ab90b86fc49821b3986f8a761eef8a"
         }
       ]
     },
@@ -77,11 +77,11 @@
         {
           "name": "chalk-26.3-neoforge-2.0.6-sources.jar",
           "url": "chalk-26.3-neoforge-2.0.6-sources.jar",
-          "size": 280593,
-          "sha512": "fa5ae81790f76a098cf2616fc23d7e0a1c5462f6e16ad49ff29b0f2b874211cf3a20f97a871080904e0f159b0a24445e873a49f2e7963e15e68f71393472553f",
-          "sha256": "19f5e7c92749a3343dfc3377b7677bb9bb042e6307f416dd8396dc5e491015f5",
-          "sha1": "b36d7dc7b96e54c95e819e50375a3f83d1bc73ca",
-          "md5": "97c02b1a75dda61947815866598418af"
+          "size": 284002,
+          "sha512": "368b24054d8f05a47e8b076de9294a7bf619721d4349c943907d19a1cf7565ce1f09c5f7ea8133400498f548953be17dbfa8345b427e8a80a75dc766f7077191",
+          "sha256": "dd84f6134c3b0801c3e895d4e90f49e9ac20d8d807e9aac87f4ad3f8b2c378d9",
+          "sha1": "0336325a2650011d605d6a34862fc4fa2c48132a",
+          "md5": "30bc3441e42678dfbb650b1d49edd2a8"
         }
       ]
     },
@@ -98,11 +98,11 @@
         {
           "name": "chalk-26.3-neoforge-2.0.6.jar",
           "url": "chalk-26.3-neoforge-2.0.6.jar",
-          "size": 573662,
-          "sha512": "0bea20c5e26bf59944db10034697b4c64a2fa66e0891ffe16ee9ce7b5116106a5926826ab9b6c46e33d5d582d39739e909e33319fcf7f72c63ac0b1aaccf02ee",
-          "sha256": "fa88a98946afbe94e522cf995985632839cdeff33fd0dda0572aaf1eaf8ad047",
-          "sha1": "1c337ca0eace2ab429d144e7636d3ac87c245f4d",
-          "md5": "6836f3a995c2bb4e2ad3ca1b6508ecf4"
+          "size": 578404,
+          "sha512": "a1474e26c33c9353fef8645318228718d193cbc3661b9530cf4bb3acab6d600146206330cc6f27dbf448b366e2c696229c4e0b32e86922871edaf128d241fc36",
+          "sha256": "1d921c492c0306e23508ec26970f88cc1be6ef5b7bc85b7109c33cfe618160c3",
+          "sha1": "33d73f2f8e39042a77253de0c11fa5805d928513",
+          "md5": "f6ab90b86fc49821b3986f8a761eef8a"
         }
       ]
     }

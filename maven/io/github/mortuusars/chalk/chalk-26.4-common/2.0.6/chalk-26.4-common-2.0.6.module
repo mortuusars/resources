@@ -1,0 +1,133 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mortuusars.chalk",
+    "module": "chalk-26.4-common",
+    "version": "2.0.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-common-neoforgeapi",
+          "version": {
+            "requires": "26.4.2"
+          }
+        },
+        {
+          "group": "mezz.jei",
+          "module": "jei-26.4-common-api",
+          "version": {
+            "requires": "32.3.0.7"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "chalk-26.4-common-2.0.6.jar",
+          "url": "chalk-26.4-common-2.0.6.jar",
+          "size": 383350,
+          "sha512": "b8cc60663e90c90225ed1c6e1fe4992b91bfbe23aa1019e1fa9c344816476407bb7a9384a36b0c860b74cd7a8a409602cdcde7f13a2990988b41e5f3132b86c6",
+          "sha256": "d08c9441d3d64c94812d87b29e6918bedaad3c749a9bc5e1726075a2cb8b71e0",
+          "sha1": "d64d962ffca922c750039a2b6c9bd9f4e75007f4",
+          "md5": "3da44c67c2c4e58063b98b894ae30fbb"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-common-neoforgeapi",
+          "version": {
+            "requires": "26.4.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "chalk-26.4-common-2.0.6.jar",
+          "url": "chalk-26.4-common-2.0.6.jar",
+          "size": 383350,
+          "sha512": "b8cc60663e90c90225ed1c6e1fe4992b91bfbe23aa1019e1fa9c344816476407bb7a9384a36b0c860b74cd7a8a409602cdcde7f13a2990988b41e5f3132b86c6",
+          "sha256": "d08c9441d3d64c94812d87b29e6918bedaad3c749a9bc5e1726075a2cb8b71e0",
+          "sha1": "d64d962ffca922c750039a2b6c9bd9f4e75007f4",
+          "md5": "3da44c67c2c4e58063b98b894ae30fbb"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "chalk-26.4-common-2.0.6-sources.jar",
+          "url": "chalk-26.4-common-2.0.6-sources.jar",
+          "size": 263709,
+          "sha512": "feea824d61737a37dbc7887f8fb0596c27d0720957d702231a15eb1097f2f1da4d207c42c25754dee9c0b6145ce76eede1701356b4058e7b0276a80e91194aff",
+          "sha256": "c0ef840f0b3192b3e4040a157846503cfd7c8c7ba53b869b0cbc1ca85d11bcc3",
+          "sha1": "254f5ed6c905f7c8be507bc2e3711a6baff0b3a8",
+          "md5": "720bcc3b043521f89d0695c5ef38b37b"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "chalk-26.4-common-2.0.6.jar",
+          "url": "chalk-26.4-common-2.0.6.jar",
+          "size": 383350,
+          "sha512": "b8cc60663e90c90225ed1c6e1fe4992b91bfbe23aa1019e1fa9c344816476407bb7a9384a36b0c860b74cd7a8a409602cdcde7f13a2990988b41e5f3132b86c6",
+          "sha256": "d08c9441d3d64c94812d87b29e6918bedaad3c749a9bc5e1726075a2cb8b71e0",
+          "sha1": "d64d962ffca922c750039a2b6c9bd9f4e75007f4",
+          "md5": "3da44c67c2c4e58063b98b894ae30fbb"
+        }
+      ]
+    }
+  ]
+}

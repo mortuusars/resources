@@ -43,11 +43,11 @@
         {
           "name": "chalk-26.3-common-2.0.6.jar",
           "url": "chalk-26.3-common-2.0.6.jar",
-          "size": 376928,
-          "sha512": "fe7cfe8b30671430a567480578c1d9cb022a851556aacca5a5fa982e29613c9a606f792ca3dc2e0a2e2caa26b9137df5ab3d87facb73721326a167075354a45a",
-          "sha256": "3a4d10512764b06ebfa6f1719dd4ebd67f17b876caa085393ff60c92218977fb",
-          "sha1": "a79d3dea4312b2ac05df5bc20e71f94162eb8d9a",
-          "md5": "dffb396f9ce2842cc9ef926c0163d472"
+          "size": 382317,
+          "sha512": "ae6a5a7ca39e87fc2a705b00427c5f6fcf63c18b4f4d6c2a5593e8e618875a1645c9173fee2e12253e2bf82e54220f68cdec0a92a60f7209a05d683e7d31e167",
+          "sha256": "0060bb8404b1d75f4f8905448b21703548ba54db4f4ef63085b68ca7f36b6750",
+          "sha1": "2c6b2129307d15526c533522e7c303c5c0cb73d9",
+          "md5": "382d60ff45f3bac332f8d6d8d8466d4f"
         }
       ]
     },
@@ -80,11 +80,11 @@
         {
           "name": "chalk-26.3-common-2.0.6.jar",
           "url": "chalk-26.3-common-2.0.6.jar",
-          "size": 376928,
-          "sha512": "fe7cfe8b30671430a567480578c1d9cb022a851556aacca5a5fa982e29613c9a606f792ca3dc2e0a2e2caa26b9137df5ab3d87facb73721326a167075354a45a",
-          "sha256": "3a4d10512764b06ebfa6f1719dd4ebd67f17b876caa085393ff60c92218977fb",
-          "sha1": "a79d3dea4312b2ac05df5bc20e71f94162eb8d9a",
-          "md5": "dffb396f9ce2842cc9ef926c0163d472"
+          "size": 382317,
+          "sha512": "ae6a5a7ca39e87fc2a705b00427c5f6fcf63c18b4f4d6c2a5593e8e618875a1645c9173fee2e12253e2bf82e54220f68cdec0a92a60f7209a05d683e7d31e167",
+          "sha256": "0060bb8404b1d75f4f8905448b21703548ba54db4f4ef63085b68ca7f36b6750",
+          "sha1": "2c6b2129307d15526c533522e7c303c5c0cb73d9",
+          "md5": "382d60ff45f3bac332f8d6d8d8466d4f"
         }
       ]
     },
@@ -100,11 +100,11 @@
         {
           "name": "chalk-26.3-common-2.0.6-sources.jar",
           "url": "chalk-26.3-common-2.0.6-sources.jar",
-          "size": 259877,
-          "sha512": "5fe2254c4715aadad28db0daa8176028e0027c3a7d0422979a0832c21b12a0812b527464b6b29716415b3e53d0992232deb2344801bd4e0cfd877993572df423",
-          "sha256": "435b5607cf8bf659fb9806b1b8c18003cb498ce2682c05756b24b7220e1f658b",
-          "sha1": "a03510375ac1e2822f40b9769f063c65745910be",
-          "md5": "2beba13780e972d54b30d4a0a205df3d"
+          "size": 263436,
+          "sha512": "3682ed335dfa5f2d045c3b71674b014b93397f1dddeccf8a1ee0a8b9734d9ffaaf1f1262b8417899cc79c5204a7caba9a205a3c30aefc4397025825cc22ca9eb",
+          "sha256": "0d06365ddc25cd6f0c567c6f9c0ade7f4c93aea78c4bc357e84ccadc0990ae3b",
+          "sha1": "290b30fa49f77ccb9027bef62456b84c0519672e",
+          "md5": "ecb047309bade4f20698ef2fd5e70261"
         }
       ]
     },
@@ -121,11 +121,11 @@
         {
           "name": "chalk-26.3-common-2.0.6.jar",
           "url": "chalk-26.3-common-2.0.6.jar",
-          "size": 376928,
-          "sha512": "fe7cfe8b30671430a567480578c1d9cb022a851556aacca5a5fa982e29613c9a606f792ca3dc2e0a2e2caa26b9137df5ab3d87facb73721326a167075354a45a",
-          "sha256": "3a4d10512764b06ebfa6f1719dd4ebd67f17b876caa085393ff60c92218977fb",
-          "sha1": "a79d3dea4312b2ac05df5bc20e71f94162eb8d9a",
-          "md5": "dffb396f9ce2842cc9ef926c0163d472"
+          "size": 382317,
+          "sha512": "ae6a5a7ca39e87fc2a705b00427c5f6fcf63c18b4f4d6c2a5593e8e618875a1645c9173fee2e12253e2bf82e54220f68cdec0a92a60f7209a05d683e7d31e167",
+          "sha256": "0060bb8404b1d75f4f8905448b21703548ba54db4f4ef63085b68ca7f36b6750",
+          "sha1": "2c6b2129307d15526c533522e7c303c5c0cb73d9",
+          "md5": "382d60ff45f3bac332f8d6d8d8466d4f"
         }
       ]
     }
