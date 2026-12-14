@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mortuusars.chalk",
+    "module": "chalk-1.21.1-neoforge",
+    "version": "2.0.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "chalk-1.21.1-neoforge-2.0.6.jar",
+          "url": "chalk-1.21.1-neoforge-2.0.6.jar",
+          "size": 798801,
+          "sha512": "56af2efd65a2f42239785792dc08a111685f352fc07f04dda799745b707cb917ceace570cb86470db0d65589d725016172517fbce6b018762bf0af4dfae5b00f",
+          "sha256": "d16d858056de31c9e1d164e4ecb177efe9c9a301f57352a4e87efd81807def47",
+          "sha1": "b7bb537eae7ea48d59da98972534dd9157b2e11d",
+          "md5": "1c05691f7957101879dcd2cc8d9b960f"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.llamalad7",
+          "module": "mixinextras-neoforge",
+          "version": {
+            "requires": "0.4.1"
+          }
+        },
+        {
+          "group": "io.github.mortuusars.mortaar",
+          "module": "mortaar-1.21.1-neoforge",
+          "version": {
+            "requires": "1.7.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "chalk-1.21.1-neoforge-2.0.6.jar",
+          "url": "chalk-1.21.1-neoforge-2.0.6.jar",
+          "size": 798801,
+          "sha512": "56af2efd65a2f42239785792dc08a111685f352fc07f04dda799745b707cb917ceace570cb86470db0d65589d725016172517fbce6b018762bf0af4dfae5b00f",
+          "sha256": "d16d858056de31c9e1d164e4ecb177efe9c9a301f57352a4e87efd81807def47",
+          "sha1": "b7bb537eae7ea48d59da98972534dd9157b2e11d",
+          "md5": "1c05691f7957101879dcd2cc8d9b960f"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "chalk-1.21.1-neoforge-2.0.6-sources.jar",
+          "url": "chalk-1.21.1-neoforge-2.0.6-sources.jar",
+          "size": 22150,
+          "sha512": "a754c528edc8c096788ae9e2af85eac045e4f0e2d66f6069bed8f3b4fce2036b1af8e3dae68fbff835980adf29746e5789aeaa6cbbae1da255942ad754d85a30",
+          "sha256": "3492e6cf2e899f5ee81d35eb816f4b6417b603b966fab3389e23fdafe36f9a1e",
+          "sha1": "c7ecec29b9ae24003db2c614f29cc60625cd5c47",
+          "md5": "b2ffd63e2170578ace1ab7f33daeae59"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "chalk-1.21.1-neoforge-2.0.6-dev-shadow.jar",
+          "url": "chalk-1.21.1-neoforge-2.0.6-dev-shadow.jar",
+          "size": 441125,
+          "sha512": "e9c8f4f68445b95c507c259c61ea240adc4b5b533656f68c77be9d8e6e41fc2dda54ef4ff2ecc6aeeea0101e4fcf499fad16f23c912e2adb5a3b4b34e0665dd5",
+          "sha256": "8a0f6f75c818855f19c0bdb6573c6a360e65b36ab7aac8c01a7adbb18f7104c6",
+          "sha1": "d95af137106a5a0a04ae96230adbf7fd48f0a797",
+          "md5": "d48cd033877078a46c997d2afd6decd7"
+        }
+      ]
+    }
+  ]
+}
