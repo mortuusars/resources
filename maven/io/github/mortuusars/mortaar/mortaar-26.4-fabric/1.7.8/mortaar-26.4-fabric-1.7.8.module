@@ -1,0 +1,133 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mortuusars.mortaar",
+    "module": "mortaar-26.4-fabric",
+    "version": "1.7.8",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.169.3+26.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mortaar-26.4-fabric-1.7.8.jar",
+          "url": "mortaar-26.4-fabric-1.7.8.jar",
+          "size": 167804,
+          "sha512": "af97de31546e74dd40f03aabe4059e7d4c9b6e4f54fc21dd5bcae7d4c359ea3b20049d25f547410a95e077fde4181837fbf9c585ea0d458e62984b394764d222",
+          "sha256": "86ed62c9d8c25dd62f37094f33791e950f27b5b67c4f73626b366bdcb5cfb185",
+          "sha1": "7729a1c7af4608f9693c95bb23a3e9988dc8780c",
+          "md5": "80f5f4624ffa6d5f30c4d1be887c62f7"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.169.3+26.4"
+          }
+        },
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-fabric",
+          "version": {
+            "requires": "26.4.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mortaar-26.4-fabric-1.7.8.jar",
+          "url": "mortaar-26.4-fabric-1.7.8.jar",
+          "size": 167804,
+          "sha512": "af97de31546e74dd40f03aabe4059e7d4c9b6e4f54fc21dd5bcae7d4c359ea3b20049d25f547410a95e077fde4181837fbf9c585ea0d458e62984b394764d222",
+          "sha256": "86ed62c9d8c25dd62f37094f33791e950f27b5b67c4f73626b366bdcb5cfb185",
+          "sha1": "7729a1c7af4608f9693c95bb23a3e9988dc8780c",
+          "md5": "80f5f4624ffa6d5f30c4d1be887c62f7"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "mortaar-26.4-fabric-1.7.8-sources.jar",
+          "url": "mortaar-26.4-fabric-1.7.8-sources.jar",
+          "size": 82348,
+          "sha512": "2cbc9bf309f1745d244789ece9726f740f6f6a24ccb7411aea768babfc0ffbdf68899753b97f96b798b3f59d11118b5b873a43973039cd4e51dc02904fd823e8",
+          "sha256": "058e53a013e346e821b75b16ef3ebb6194e60af82cb2b106b58dc4901099aa95",
+          "sha1": "a03f2aead4b3c5cb035d3a9f0d44c236aeb8d4cd",
+          "md5": "aa0395bb1c0e45899d45cf14f665d8e8"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "mortaar-26.4-fabric-1.7.8.jar",
+          "url": "mortaar-26.4-fabric-1.7.8.jar",
+          "size": 167804,
+          "sha512": "af97de31546e74dd40f03aabe4059e7d4c9b6e4f54fc21dd5bcae7d4c359ea3b20049d25f547410a95e077fde4181837fbf9c585ea0d458e62984b394764d222",
+          "sha256": "86ed62c9d8c25dd62f37094f33791e950f27b5b67c4f73626b366bdcb5cfb185",
+          "sha1": "7729a1c7af4608f9693c95bb23a3e9988dc8780c",
+          "md5": "80f5f4624ffa6d5f30c4d1be887c62f7"
+        }
+      ]
+    }
+  ]
+}

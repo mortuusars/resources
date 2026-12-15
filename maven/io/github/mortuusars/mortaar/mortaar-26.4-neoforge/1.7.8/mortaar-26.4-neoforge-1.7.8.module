@@ -1,0 +1,101 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mortuusars.mortaar",
+    "module": "mortaar-26.4-neoforge",
+    "version": "1.7.8",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "mortaar-26.4-neoforge-1.7.8.jar",
+          "url": "mortaar-26.4-neoforge-1.7.8.jar",
+          "size": 169093,
+          "sha512": "0575b06d6229d89e54be2564d1c8b3dfa9b10f903f4bc84919b25f7f0ac11b59a353128bb85967ea2d676bdbef95dd697da804dcdb0397a304a135be3debb648",
+          "sha256": "2158c4e4eedd4dacdb3e4140abe8e9fa5929682a729051954ceae406c4dc5760",
+          "sha1": "3aa5485f9dd174a862d36da6f660131231060d7a",
+          "md5": "a6a547054248171f5c9599355220161d"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "mortaar-26.4-neoforge-1.7.8.jar",
+          "url": "mortaar-26.4-neoforge-1.7.8.jar",
+          "size": 169093,
+          "sha512": "0575b06d6229d89e54be2564d1c8b3dfa9b10f903f4bc84919b25f7f0ac11b59a353128bb85967ea2d676bdbef95dd697da804dcdb0397a304a135be3debb648",
+          "sha256": "2158c4e4eedd4dacdb3e4140abe8e9fa5929682a729051954ceae406c4dc5760",
+          "sha1": "3aa5485f9dd174a862d36da6f660131231060d7a",
+          "md5": "a6a547054248171f5c9599355220161d"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "mortaar-26.4-neoforge-1.7.8-sources.jar",
+          "url": "mortaar-26.4-neoforge-1.7.8-sources.jar",
+          "size": 84079,
+          "sha512": "f8a985cc072ecf96c93595b908b68187f7d3f10be8aefb76c3e4f39d063601ec09367420aedf9452d3f4187af2ac3e5a711792e7d7122285d72c41f30c5b0006",
+          "sha256": "0c3d35d0e78aaec4e18b8e075ffb8dd60a717fb6b69df24efb93759664230c44",
+          "sha1": "1975970184304d83b628a04763168c360d0ea420",
+          "md5": "3a7a95ad0ec08061c385b31568b96009"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "mortaar-26.4-neoforge-1.7.8.jar",
+          "url": "mortaar-26.4-neoforge-1.7.8.jar",
+          "size": 169093,
+          "sha512": "0575b06d6229d89e54be2564d1c8b3dfa9b10f903f4bc84919b25f7f0ac11b59a353128bb85967ea2d676bdbef95dd697da804dcdb0397a304a135be3debb648",
+          "sha256": "2158c4e4eedd4dacdb3e4140abe8e9fa5929682a729051954ceae406c4dc5760",
+          "sha1": "3aa5485f9dd174a862d36da6f660131231060d7a",
+          "md5": "a6a547054248171f5c9599355220161d"
+        }
+      ]
+    }
+  ]
+}
