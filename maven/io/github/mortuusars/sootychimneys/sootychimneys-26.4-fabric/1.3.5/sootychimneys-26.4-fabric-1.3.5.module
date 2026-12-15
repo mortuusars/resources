@@ -1,0 +1,140 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mortuusars.sootychimneys",
+    "module": "sootychimneys-26.4-fabric",
+    "version": "1.3.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.169.3+26.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sootychimneys-26.4-fabric-1.3.5.jar",
+          "url": "sootychimneys-26.4-fabric-1.3.5.jar",
+          "size": 308211,
+          "sha512": "0825e9950ee5881e1dd21c86b068082069ddf6b2f0c7d9ba2ab7f9b1f20adb9546858f96db641242b1b65b1fa7a588bc15014432d855484548b172879f873127",
+          "sha256": "6e60f3533d88973a672e2d2bfff5173da177348d7764c2e5a7ab3d1e1af9b84e",
+          "sha1": "8e28384ef9f781a66d8f096a1b94c031b7fbe1ea",
+          "md5": "fa0e4554ee29b100b1cd02fe3a3fb212"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "io.github.mortuusars.mortaar",
+          "module": "mortaar-26.4-fabric",
+          "version": {
+            "requires": "1.7.6"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.169.3+26.4"
+          }
+        },
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-fabric",
+          "version": {
+            "requires": "26.4.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sootychimneys-26.4-fabric-1.3.5.jar",
+          "url": "sootychimneys-26.4-fabric-1.3.5.jar",
+          "size": 308211,
+          "sha512": "0825e9950ee5881e1dd21c86b068082069ddf6b2f0c7d9ba2ab7f9b1f20adb9546858f96db641242b1b65b1fa7a588bc15014432d855484548b172879f873127",
+          "sha256": "6e60f3533d88973a672e2d2bfff5173da177348d7764c2e5a7ab3d1e1af9b84e",
+          "sha1": "8e28384ef9f781a66d8f096a1b94c031b7fbe1ea",
+          "md5": "fa0e4554ee29b100b1cd02fe3a3fb212"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "sootychimneys-26.4-fabric-1.3.5-sources.jar",
+          "url": "sootychimneys-26.4-fabric-1.3.5-sources.jar",
+          "size": 111680,
+          "sha512": "473581ec792a66596eef31e8907a93feb62cfb5f8b7f88b8396bc24fd7d5693e97fed821a64b32c018b80d3b1a6799adb3d40b7818b2f256036649d44d4bcddd",
+          "sha256": "ff4d6d06a2eb4b0cbddede1f4e9889984ca56a080a4a05d3755a12d98d4c01d0",
+          "sha1": "dd609c91c236fa0ea46cac4c5e6a0f1463d1c887",
+          "md5": "f0ef2979d15b7ceec6f36ca9a6883042"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "sootychimneys-26.4-fabric-1.3.5.jar",
+          "url": "sootychimneys-26.4-fabric-1.3.5.jar",
+          "size": 308211,
+          "sha512": "0825e9950ee5881e1dd21c86b068082069ddf6b2f0c7d9ba2ab7f9b1f20adb9546858f96db641242b1b65b1fa7a588bc15014432d855484548b172879f873127",
+          "sha256": "6e60f3533d88973a672e2d2bfff5173da177348d7764c2e5a7ab3d1e1af9b84e",
+          "sha1": "8e28384ef9f781a66d8f096a1b94c031b7fbe1ea",
+          "md5": "fa0e4554ee29b100b1cd02fe3a3fb212"
+        }
+      ]
+    }
+  ]
+}

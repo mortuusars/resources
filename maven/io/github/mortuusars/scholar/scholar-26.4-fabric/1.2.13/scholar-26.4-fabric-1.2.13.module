@@ -1,0 +1,140 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mortuusars.scholar",
+    "module": "scholar-26.4-fabric",
+    "version": "1.2.13",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.169.3+26.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "scholar-26.4-fabric-1.2.13.jar",
+          "url": "scholar-26.4-fabric-1.2.13.jar",
+          "size": 877920,
+          "sha512": "cb0e15fa97c42c8467428073a6a702cca6af0a5cf8821068b9dce915013302e9d1008653bab22c64d403995ebf3e9a2599ba83752273ac7f99042d06ac79d7cf",
+          "sha256": "d1cb722b6956625cfa2af0ec567ccb42f228f0b3a2c8346817764fd4232da485",
+          "sha1": "68ef81b91efa4b1d552075a3acd08742f854fbfa",
+          "md5": "9ce7bde1e833282e8be2723eae183393"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "io.github.mortuusars.mortaar",
+          "module": "mortaar-26.4-fabric",
+          "version": {
+            "requires": "1.7.8"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.169.3+26.4"
+          }
+        },
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-fabric",
+          "version": {
+            "requires": "26.4.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "scholar-26.4-fabric-1.2.13.jar",
+          "url": "scholar-26.4-fabric-1.2.13.jar",
+          "size": 877920,
+          "sha512": "cb0e15fa97c42c8467428073a6a702cca6af0a5cf8821068b9dce915013302e9d1008653bab22c64d403995ebf3e9a2599ba83752273ac7f99042d06ac79d7cf",
+          "sha256": "d1cb722b6956625cfa2af0ec567ccb42f228f0b3a2c8346817764fd4232da485",
+          "sha1": "68ef81b91efa4b1d552075a3acd08742f854fbfa",
+          "md5": "9ce7bde1e833282e8be2723eae183393"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "scholar-26.4-fabric-1.2.13-sources.jar",
+          "url": "scholar-26.4-fabric-1.2.13-sources.jar",
+          "size": 567089,
+          "sha512": "3b866e42e60d0fd63ef5d893dafa42310499ca23ea2b9a0f426fd12dc19923965c362f9ea37e71072ba06e0cb1bcb890cffc78f700d6caa194097744b0fe761c",
+          "sha256": "3a944acd516eb347b6b360d96f9926aec42c5e50ded0c52659055e7784c1de63",
+          "sha1": "2bf81b01bdd60940ec360e92d2d45f9fd2674158",
+          "md5": "20e39a3d534f8d47e252979d6a8098b6"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "scholar-26.4-fabric-1.2.13.jar",
+          "url": "scholar-26.4-fabric-1.2.13.jar",
+          "size": 877920,
+          "sha512": "cb0e15fa97c42c8467428073a6a702cca6af0a5cf8821068b9dce915013302e9d1008653bab22c64d403995ebf3e9a2599ba83752273ac7f99042d06ac79d7cf",
+          "sha256": "d1cb722b6956625cfa2af0ec567ccb42f228f0b3a2c8346817764fd4232da485",
+          "sha1": "68ef81b91efa4b1d552075a3acd08742f854fbfa",
+          "md5": "9ce7bde1e833282e8be2723eae183393"
+        }
+      ]
+    }
+  ]
+}

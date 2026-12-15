@@ -1,0 +1,126 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.mortuusars.mortaar",
+    "module": "mortaar-26.4-common",
+    "version": "1.7.7",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-common-neoforgeapi",
+          "version": {
+            "requires": "26.4.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mortaar-26.4-common-1.7.7.jar",
+          "url": "mortaar-26.4-common-1.7.7.jar",
+          "size": 150065,
+          "sha512": "bc10ab5bb94f93151f2b01c5036c53c052e3bb18b359b7c52f92582b06559a9aea8711de6f8e32b32d2709fe1259ed436825299b51b10b1501deffe39e368192",
+          "sha256": "e154323bc389b6db4e42a330af0c70ebee282b1e239d61ca3013adc3e7fa9927",
+          "sha1": "d54581582d992bbbc4e7f873f6879e2387d7f57f",
+          "md5": "065018455ee6d63e8c8f283a004bff38"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-common-neoforgeapi",
+          "version": {
+            "requires": "26.4.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mortaar-26.4-common-1.7.7.jar",
+          "url": "mortaar-26.4-common-1.7.7.jar",
+          "size": 150065,
+          "sha512": "bc10ab5bb94f93151f2b01c5036c53c052e3bb18b359b7c52f92582b06559a9aea8711de6f8e32b32d2709fe1259ed436825299b51b10b1501deffe39e368192",
+          "sha256": "e154323bc389b6db4e42a330af0c70ebee282b1e239d61ca3013adc3e7fa9927",
+          "sha1": "d54581582d992bbbc4e7f873f6879e2387d7f57f",
+          "md5": "065018455ee6d63e8c8f283a004bff38"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "mortaar-26.4-common-1.7.7-sources.jar",
+          "url": "mortaar-26.4-common-1.7.7-sources.jar",
+          "size": 75648,
+          "sha512": "7ef1586456cd566680fa0cfb6c8997e59f915c1d9a64e4a717fb3760d69f50f753f029e08c62a0b6954724fda474c3c9e6e0d98bdf3293a3c4a7c1545e8de699",
+          "sha256": "6dcfeb0132650d4e97a4603dc6f972b336187a83445b50ce33e07878fe222031",
+          "sha1": "5a0cad330c9165a1fa607b3440b9b38b27cacb94",
+          "md5": "a0d34309a85c8c15500a8fe333cac4f7"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "mortaar-26.4-common-1.7.7.jar",
+          "url": "mortaar-26.4-common-1.7.7.jar",
+          "size": 150065,
+          "sha512": "bc10ab5bb94f93151f2b01c5036c53c052e3bb18b359b7c52f92582b06559a9aea8711de6f8e32b32d2709fe1259ed436825299b51b10b1501deffe39e368192",
+          "sha256": "e154323bc389b6db4e42a330af0c70ebee282b1e239d61ca3013adc3e7fa9927",
+          "sha1": "d54581582d992bbbc4e7f873f6879e2387d7f57f",
+          "md5": "065018455ee6d63e8c8f283a004bff38"
+        }
+      ]
+    }
+  ]
+}
